@@ -111,6 +111,9 @@ class MotorID(IntEnum):
     WAIST     = 8
     SHOULDER  = 9
     ELBOW     = 10
+    PITCH     = 11
+    ROLL      = 12
+    END_EFFECTOR  = 13
 
 
 # Parsed CAN ID
