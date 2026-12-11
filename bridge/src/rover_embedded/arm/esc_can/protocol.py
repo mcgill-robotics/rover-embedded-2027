@@ -355,7 +355,8 @@ def build_multi_speed_frame(
     )
     return arb_id, pack_multi_speeds(speeds)
 
-
+# Tony Message 11 December 2026: the below is unused
+# and is weird. We will be using build_single_run_frame for arm stuff.
 def build_multi_position_arm_frame(
     positions: dict[int, float],
 ) -> tuple[int, bytes]:
