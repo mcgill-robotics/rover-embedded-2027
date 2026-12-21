@@ -13,7 +13,7 @@ import can
 import paho.mqtt.client as mqtt
 import pytest
 
-from rover_embedded.arm.esc_can.can_mqtt import (
+from rover_embedded.arm.esc_can.archive_can_mqtt import (
         RX_TOPIC_FILTER,
         CanMqttBridge,
         rx_topic,
